@@ -139,12 +139,11 @@ known to work with L4Re and Fiasco, but your mileage may vary. If unsure or out
 of luck with your distribution, try installing the following and point your PATH
 environment variable to it:
 
-  * Linaro Toolchains for ARM
-    * 32-bit ARMv7 Cortex-A, hard-float, little-endian: [arm-linux-gnueabihf](https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/)
-    * 64-bit ARMv8 Cortex-A, little-endian: [aarch64-linux-gnu](https://releases.linaro.org/components/toolchain/binaries/latest-7/aarch64-linux-gnu/)
+  * Arm GNU Toolchain for ARM
+    * 32-bit ARMv7 Cortex-A, hard-float, little-endian, GCC 12.3.1, binutils 2.40: [arm-none-linux-gnueabihf](https://developer.arm.com/-/media/Files/downloads/gnu/12.3.rel1/binrel/arm-gnu-toolchain-12.3.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz)
+    * 64-bit ARMv8 Cortex-A, little-endian, GCC 12.3.1, binutils 2.40: [aarch64-none-linux-gnu](https://developer.arm.com/-/media/Files/downloads/gnu/12.3.rel1/binrel/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu.tar.xz)
   * Codescape GNU Tools for MIPS
-    * MIPS32R5 and MIPS64R5: [mips-mti-linux-gnu](https://codescape.mips.com/components/toolchain/2017.10-08/Codescape.GNU.Tools.Package.2017.10-08.for.MIPS.MTI.Linux.CentOS-5.x86_64.tar.gz)
-    * MIPS32R6 and MIPS64R6: [mips-img-linux-gnu](https://codescape.mips.com/components/toolchain/2017.10-08/Codescape.GNU.Tools.Package.2017.10-08.for.MIPS.IMG.Linux.CentOS-5.x86_64.tar.gz)
+    * MIPS32R2-MIPS32R6 and MIPS64R2-MIPS64R6, GCC 9.3.0, binutils 2.31.1: [mips-mti-linux-gnu](https://codescape.mips.com/components/toolchain/2020.06-01/Codescape.GNU.Tools.Package.2020.06-01.for.MIPS.MTI.Linux.CentOS-6.x86_64.tar.gz)
 
 The cross-compilation of L4Re and Fiasco is similar to the normal build:
 
