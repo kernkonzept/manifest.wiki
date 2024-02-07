@@ -172,7 +172,7 @@ local function vm(id, vbus)
     fdt = "rom/virt-arm_virt-64-pl031.dtb",
     kernel = "rom/Image.gz",
     vbus = vbus,
-    bootargs = "console=hvc0 earlyprintk=1 rdinit=/init",
+    bootargs = "console=ttyAMA0 earlyprintk=1 rdinit=/init",
     ext_args = { "-i" }
   });
 end

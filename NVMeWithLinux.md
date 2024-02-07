@@ -170,7 +170,7 @@ vmm.start_vm({
   mon = false,
   rd = "rom/ramdisk-x86_64.cpio.gz",
   fdt = "rom/virt-pc.dtb",
-  bootargs = "console=hvc0 earlyprintk=1 rdinit=/bin/sh",
+  bootargs = "console=ttyS0 earlyprintk=1 rdinit=/bin/sh",
   kernel = "rom/bzImage",
   log = L4.Env.log,
   ext_caps =
