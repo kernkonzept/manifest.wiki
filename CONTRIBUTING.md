@@ -9,7 +9,7 @@ contribution we are required to have a signed Contributor License Agreement
 2. That you give us the rights to use your contribution.
 
 Please sign the [Contributor License Agreement][1] and email it to
-**licensing@kernkonzept.com**, fax to +49 351 41 888 619, or send the
+**licensing@kernkonzept.com**, or send the
 original to Kernkonzept GmbH, Buchenstr. 16b, 01097 Dresden, Germany.
 
 If you feel it is too cumbersome to go through the whole CLA process for
