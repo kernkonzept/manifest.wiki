@@ -60,7 +60,7 @@ a build directory:
     [somedir/l4] $ cd ../build-amd64
     [somedir/build-amd64] $ make oldconfig
 
-Note that amd64 / x86_64 is the default, so not interactive selection is
+Note that amd64 / x86_64 is the default, so no interactive selection is
 necessary. If you want to check, please use ``make config``.
 Also note that the build directory can be arbitrary. *build-amd64* is used
 as an example here.
