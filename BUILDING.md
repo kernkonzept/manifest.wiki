@@ -10,7 +10,7 @@ Depending on your host system, you might need to install some prerequisities.
 On Debian 12 (Bookworm), make sure you have the required packages installed together with
 their dependencies by running the following command with sufficient privileges:
 
-    [somedir] $ apt-get install git make liburi-perl libpar-packer-perl libgit-repository-perl libxml-mini-perl gcc g++ libc6-dev-i386 libncurses6-dev qemu xorriso mtools flex bison pkg-config gawk liburi-perl device-tree-compiler
+    [somedir] $ apt-get install git make liburi-perl libpar-packer-perl libgit-repository-perl libxml-mini-perl gcc g++ libc6-dev-i386 libncurses6-dev qemu xorriso mtools flex bison pkg-config gawk liburi-perl device-tree-compiler dialog wget doxygen graphviz bison flex
 
 On top of a fresh Fedora 27 install, you will need the following packages and
 their dependencies:
